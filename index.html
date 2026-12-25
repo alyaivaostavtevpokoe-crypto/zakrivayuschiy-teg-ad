@@ -4,15 +4,217 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+
+    <!-- Фавиконки -->
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
+
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <!-- Спрайт с иконкой дискеты -->
+    <svg style="display: none">
+      <symbol id="floppy" viewBox="0 0 21 21">
+        <path d="M0 0h15l6 6v15H0V0zm3 3v12h12V7l-4-4H3zm2 1h6v3H5V4zm0 6h8v5H5v-5z" />
+      </symbol>
+    </svg>
+
+    <header class="header">
+      <div class="header__logo">
+        <span class="header__logo-text">&lt;/HTML&gt;</span>
+        <span class="header__subtitle">закрывающий тег</span>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Карточка 1 -->
+      <article class="card">
+        <h2 class="card__title">Первые шаги в вёрстке</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--mono"
+            src="./images/card-1.jpg.jfif"
+            alt="Первые шаги в вёрстке"
+            width="700"
+            height="700"
+          />
+          <span class="card__label">Старт</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Помню, как впервые открыл редактор кода и не понимал, что такое тег.
+            Сейчас уже смешно вспоминать. Главное — не бояться начинать.
+          </p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <!-- ВСТАВЬТЕ СЮДА SVG СЕРДЦА ИЗ FIGMA -->
+              <svg class="like-icon" viewBox="0 0 39 36" xmlns="http://www.w3.org/2000/svg">
+                <g class="heart">
+                  <path class="core" d="M19.5 34C19.5 34 2 24 2 11C2 5 6.5 2 11 2C14.5 2 17.5 4 19.5 7C21.5 4 24.5 2 28 2C32.5 2 37 5 37 11C37 24 19.5 34 19.5 34Z" />
+                  <path class="main-body" d="M19.5 34C19.5 34 2 24 2 11C2 5 6.5 2 11 2C14.5 2 17.5 4 19.5 7C21.5 4 24.5 2 28 2C32.5 2 37 5 37 11C37 24 19.5 34 19.5 34Z" />
+                  <path class="contour" d="M19.5 34C19.5 34 2 24 2 11C2 5 6.5 2 11 2C14.5 2 17.5 4 19.5 7C21.5 4 24.5 2 28 2C32.5 2 37 5 37 11C37 24 19.5 34 19.5 34Z" />
+                </g>
+                <path class="sparks" d="M4 3L6 5M35 3L33 5M4 20L6 18M35 20L33 18" />
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 2 -->
+      <article class="card">
+        <h2 class="card__title">Первый макет</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--sepia"
+            src="./images/card-2.jpg.jfif"
+            alt="Первый макет"
+            width="700"
+            height="700"
+          />
+          <span class="card__label">Вдохновение</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Наконец-то получилось сверстать что-то похожее на макет. Чувство
+            гордости переполняло, когда первый блок встал на своё место.
+          </p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <!-- SVG СЕРДЦА -->
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 3 -->
+      <article class="card">
+        <h2 class="card__title">Флексы и гриды</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--bright"
+            src="./images/card-3.jpg.jfif"
+            alt="Флексы и гриды"
+            width="700"
+            height="700"
+          />
+          <span class="card__label">Прозрение</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Когда понял, что флексбокс — это не магия, а просто инструмент,
+            жизнь стала проще. А гриды открыли совершенно новый уровень.
+          </p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <!-- SVG СЕРДЦА -->
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 4 -->
+      <article class="card">
+        <h2 class="card__title">Адаптивность</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--invert"
+            src="./images/card-4.jpg"
+            alt="Адаптивность"
+            width="700"
+            height="700"
+          />
+          <span class="card__label">Смирение</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Адаптив — это боль и красота одновременно. Когда сайт одинаково
+            хорош на телефоне и мониторе — это победа.
+          </p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <!-- SVG СЕРДЦА -->
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 5 -->
+      <article class="card">
+        <h2 class="card__title">Анимации</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--blur"
+            src="./images/card-5.jpg"
+            alt="Анимации"
+            width="700"
+            height="700"
+          />
+          <span class="card__label">Магия</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Keyframes, transition, transform — сначала пугали, а потом
+            оказалось, что это самое интересное в вёрстке. Движение оживляет
+            страницу.
+          </p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится">
+              <!-- SVG СЕРДЦА -->
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Кнопка «Сохранить на память» -->
+      <button class="save-button button" type="button" id="save-button">
+        <svg class="save-button__icon" aria-hidden="true">
+          <use href="#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+
+    <!-- Модальное окно -->
+    <dialog class="modal" id="modal">
+      <svg class="modal__icon" aria-hidden="true">
+        <use href="#floppy"></use>
+      </svg>
+      <p class="modal__text">
+        Всё готово! Нажмите «ОК», чтобы закрыть окно.
+      </p>
+      <button class="modal__ok button" type="button" id="modal-ok">
+        <span class="button__text">ОК</span>
+      </button>
+    </dialog>
+
     <script src="./scripts/like.js"></script>
+    <script>
+      const modal = document.getElementById('modal');
+      const saveButton = document.getElementById('save-button');
+      const okButton = document.getElementById('modal-ok');
+
+      saveButton.addEventListener('click', () => modal.showModal());
+      okButton.addEventListener('click', () => modal.close());
+    </script>
   </body>
 </html>
